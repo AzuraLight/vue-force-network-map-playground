@@ -2,7 +2,7 @@
   "name": "vue-force-network-map-playground",
   "private": true,
   "version": "0.1.0",
-  "description": "vue-force-network-map + vue-safe-iframe 통합 시나리오 데모",
+  "description": "vue-force-network-map + vue-bullseye-chart + vue-safe-iframe 통합 시나리오 데모",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,6 +14,7 @@
     "vue": "^3.4.27",
     "d3": "^7.9.0",
     "vue-force-network-map": "file:../vue-force-network-map",
+    "vue-bullseye-chart": "file:../vue-bullseye-chart",
     "vue-safe-iframe": "file:../vue-safe-iframe"
   },
   "devDependencies": {

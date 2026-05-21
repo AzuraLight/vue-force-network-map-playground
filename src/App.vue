@@ -2,6 +2,7 @@
 import { computed, ref, type Component } from 'vue';
 
 import NcsLearnerMapView from './views/NcsLearnerMapView.vue';
+import NcsCompetencyBullseyeView from './views/NcsCompetencyBullseyeView.vue';
 import IframeExplorerView from './views/IframeExplorerView.vue';
 import AdminCourseEmbedView from './views/AdminCourseEmbedView.vue';
 
@@ -13,6 +14,7 @@ interface DemoEntry {
 
 const demos: DemoEntry[] = [
   { key: 'ncs', label: 'NCS 학습자 맵', component: NcsLearnerMapView },
+  { key: 'ncs-bullseye', label: 'NCS 역량 적합도', component: NcsCompetencyBullseyeView },
   { key: 'iframe', label: 'iframe 익스플로러', component: IframeExplorerView },
   { key: 'admin', label: 'B 서비스 임베드', component: AdminCourseEmbedView },
 ];
@@ -27,7 +29,7 @@ const activeComponent = computed(
   <div class="app-shell">
     <aside class="app-sidebar">
       <div class="app-brand">playground</div>
-      <div class="app-sub">force-network-map × safe-iframe</div>
+      <div class="app-sub">force-map × bullseye × safe-iframe</div>
       <nav>
         <button
           v-for="d in demos"
