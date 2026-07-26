@@ -2,6 +2,7 @@
 import { computed, ref, type Component } from 'vue';
 
 import NcsLearnerMapView from './views/NcsLearnerMapView.vue';
+import NcsRoadmapView from './views/NcsRoadmapView.vue';
 import NcsCompetencyBullseyeView from './views/NcsCompetencyBullseyeView.vue';
 import IframeExplorerView from './views/IframeExplorerView.vue';
 import AdminCourseEmbedView from './views/AdminCourseEmbedView.vue';
@@ -14,6 +15,7 @@ interface DemoEntry {
 
 const demos: DemoEntry[] = [
   { key: 'ncs', label: 'NCS 학습자 맵', component: NcsLearnerMapView },
+  { key: 'ncs-roadmap', label: '역량 로드맵 (radial)', component: NcsRoadmapView },
   { key: 'ncs-bullseye', label: 'NCS 역량 적합도', component: NcsCompetencyBullseyeView },
   { key: 'iframe', label: 'iframe 익스플로러', component: IframeExplorerView },
   { key: 'admin', label: 'B 서비스 임베드', component: AdminCourseEmbedView },

@@ -3,3 +3,8 @@ dist
 .DS_Store
 *.log
 .vite
+
+# vue-tsc -b 가 소스 옆에 떨구는 산출물 — 남아 있으면 번들러가 .ts 대신 이걸 집는다.
+*.tsbuildinfo
+src/**/*.js
+src/**/*.vue.js
